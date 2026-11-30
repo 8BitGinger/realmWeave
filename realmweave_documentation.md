@@ -4,7 +4,7 @@
 
 RealmWeave is a zero-dependency, 100% client-side web application for generating photorealistic satellite-style fantasy maps and decorating them with terrain-aware roads, top-down settlements, kingdom borders, and curved cartographic typography.
 
-![Kingdom of Valen — Example Map](./screenshots/kingdom-of-valen.png)
+![LOGO](./realmWeave.webp)
 
 > *To capture the screenshot above for your repository: open `realmweave.html`, click **Export High-Res PNG** on the default **Kingdom of Valen** map (Seed `77419`), and save the file to `screenshots/kingdom-of-valen.png`.*
 
@@ -36,6 +36,10 @@ RealmWeave is a zero-dependency, 100% client-side web application for generating
 * **Medieval & Magic Desk Aesthetic:** Aged parchment drawers, walnut and leather toolbars, brushed brass sliders, and crimson wax-seal action buttons.
 * **Master Panel Toggle:** Keep ~90% of the viewport open for the map, collapse individual drawers, or use **Collapse / Expand All Panels** in the top bar.
 * **Local Persistence & Exports:** Export crisp **2x High-Resolution PNG** images (with toggleable layers for clean terrain-only exports) and save/load full editable map states locally as `.json` files.
+
+---
+
+![Kingdom of Valen — Example Map](./realmWeaveExampleValen.webp)
 
 ---
 
